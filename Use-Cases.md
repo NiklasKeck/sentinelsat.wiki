@@ -1,0 +1,1 @@
+This page contains examples of different use cases for sentinelsat:
